@@ -1,7 +1,15 @@
+// #region Императивный стиль
+
 import logo from "./logo.svg";
 import "./App.css";
 
+// #endregion Императивный стиль
+
+// #region Декларативный стиль
+
 export const App = () => {
+  const year = new Date().getFullYear();
+
   return (
     <div className="App">
       <header className="App-header">
@@ -18,7 +26,10 @@ export const App = () => {
         >
           Learn React
         </a>
+        <p>{year}</p>
       </header>
     </div>
   );
 };
+
+// #endregion Декларативный стиль
